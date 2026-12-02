@@ -1,0 +1,17 @@
+# chartwell live run: hosted Meko (Standard tier) + claude-sonnet-5-5, started 2026-11-29T06:44:55Z
+ingest {'chartwell-clinical': 122, 'chartwell-pharmacy': 160, 'chartwell-billing': 100}
+summaries ok
+medrec ok
+careplans ok
+billing ok
+audit {'traces': 101, 'denials': 25}
+Patients (Synthea FHIR R4) {'Result': 25}
+Planted medication problems found {'Result': '6/6'}
+Other alerts on unmodified Synthea data (for clinical review) {'Result': 1}
+Summary statements with a source {'Result': '234/234'}
+Overview sentences citing the record {'Result': '110/115'}
+Access denials (billing → clinical) {'Result': 25}
+Traces audited {'Result': 101}
+Synthetic patients only; not for clinical use. Access separation is enforced per agent by datapack scope and every attempt is in the trace. 
+llm: claude-sonnet-5-5 · 50 model calls · 0 fallbacks
+# exit 0 after 765s

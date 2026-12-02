@@ -1,0 +1,67 @@
+1
+00:00:01,062 --> 00:00:01,421
+Chartwell.
+
+2
+00:00:01,421 --> 00:00:04,645
+Medical records split into clinical, pharmacy and billing datapacks,
+
+3
+00:00:04,645 --> 00:00:07,870
+so each agent sees only what its role allows.
+
+4
+00:00:07,870 --> 00:00:12,886
+This recording runs on the local Meko stand-in, so it is fast and repeatable.
+
+5
+00:00:12,886 --> 00:00:15,752
+The closing card shows the numbers from the
+
+6
+00:00:15,752 --> 00:00:18,260
+live run on hosted Meko with Claude.
+
+7
+00:00:18,962 --> 00:00:23,138
+FHIR bundles from Synthea are validated and organised into the three datapacks.
+
+8
+00:00:23,839 --> 00:00:27,807
+The summariser writes pre visit summaries, and every sentence cites its source.
+
+9
+00:00:28,509 --> 00:00:32,093
+Medication reconciliation finds conflicts and missing information.
+
+10
+00:00:32,795 --> 00:00:35,867
+Care plans use the alerts shared by the other agents.
+
+11
+00:00:36,567 --> 00:00:39,825
+The billing agent reads only the billing datapack.
+
+12
+00:00:39,825 --> 00:00:43,489
+Microsoft Presidio scans its output for personal health information.
+
+13
+00:00:44,193 --> 00:00:47,649
+The audit report is built from traces, with excerpts redacted.
+
+14
+00:00:53,519 --> 00:00:56,104
+Here is a medication reconciliation, with the conflict
+
+15
+00:00:56,104 --> 00:00:58,367
+it found and the records behind it.
+
+16
+00:00:59,068 --> 00:01:02,796
+Live, all thirty two bundles were valid, all six planted
+
+17
+00:01:02,796 --> 00:01:06,524
+problems were found, and no health information leaked into billing.

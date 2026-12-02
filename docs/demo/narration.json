@@ -1,0 +1,60 @@
+{
+ "app": "chartwell",
+ "scenes": [
+  {
+   "do": "card",
+   "title": "Chartwell",
+   "lines": [
+    "Theme 6 · Medical record management",
+    "The right context, for the right clinician, with a full audit trail."
+   ],
+   "say": "Chartwell. Medical records split into clinical, pharmacy and billing datapacks, so each agent sees only what its role allows. This recording runs on the local Meko stand-in, so it is fast and repeatable. The closing card shows the numbers from the live run on hosted Meko with Claude."
+  },
+  {
+   "do": "step",
+   "step": "ingest",
+   "say": "FHIR bundles from Synthea are validated and organised into the three datapacks."
+  },
+  {
+   "do": "step",
+   "step": "summaries",
+   "say": "The summariser writes pre visit summaries, and every sentence cites its source."
+  },
+  {
+   "do": "step",
+   "step": "medrec",
+   "say": "Medication reconciliation finds conflicts and missing information."
+  },
+  {
+   "do": "step",
+   "step": "careplans",
+   "say": "Care plans use the alerts shared by the other agents."
+  },
+  {
+   "do": "step",
+   "step": "billing",
+   "say": "The billing agent reads only the billing datapack. Microsoft Presidio scans its output for personal health information."
+  },
+  {
+   "do": "step",
+   "step": "audit",
+   "say": "The audit report is built from traces, with excerpts redacted."
+  },
+  {
+   "do": "item",
+   "match": "medrec",
+   "say": "Here is a medication reconciliation, with the conflict it found and the records behind it."
+  },
+  {
+   "do": "card",
+   "title": "Live run · hosted Meko + Claude Sonnet 5.5",
+   "lines": [
+    "Valid FHIR bundles: 32 of 32",
+    "Planted problems found: 6 of 6",
+    "PHI in billing output: 0",
+    "Summary sentences with citations: 109 of 114"
+   ],
+   "say": "Live, all thirty two bundles were valid, all six planted problems were found, and no health information leaked into billing."
+  }
+ ]
+}

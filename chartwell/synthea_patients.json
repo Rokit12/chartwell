@@ -1,0 +1,2623 @@
+[
+ {
+  "synthea_id": "93058fc3-5e05-2e58-51ea-ec8226c78ce5",
+  "deceased": false,
+  "name": "Amelia Kerluke",
+  "age": 83,
+  "conditions": [
+   "Anemia",
+   "Chronic obstructive bronchitis",
+   "Ischemic heart disease",
+   "Alzheimer's disease"
+  ],
+  "meds": [
+   [
+    "albuterol",
+    "5 MG/ML Inhalation Solution",
+    "other",
+    "2026-11-14",
+    "Dr. Earlene410 Baumbach677"
+   ],
+   [
+    "fluticasone",
+    "60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler",
+    "other",
+    "2026-11-14",
+    "Dr. Earlene410 Baumbach677"
+   ],
+   [
+    "galantamine",
+    "4 MG Oral Tablet",
+    "other",
+    "2025-11-08",
+    "Dr. Earlene410 Baumbach677"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2013-05-18",
+    "Dr. Erica194 Kiehn525"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2013-05-18",
+    "Dr. Erica194 Kiehn525"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2013-05-18",
+    "Dr. Erica194 Kiehn525"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2013-05-18",
+    "Dr. Erica194 Kiehn525"
+   ],
+   [
+    "ferrous",
+    "sulfate 325 MG Oral Tablet",
+    "other",
+    "1962-07-14",
+    "Dr. Erica194 Kiehn525"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "5.9",
+    "2026-11-14"
+   ],
+   [
+    "potassium",
+    "4.6",
+    "2026-11-14"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-14",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-11-22",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2025-11-08",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2024-11-02",
+    "General examination of patient (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-14",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-11-22",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-11-08",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2024-11-02",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-14"
+ },
+ {
+  "synthea_id": "5edf8c94-af2e-f6fb-1693-b90500906e51",
+  "deceased": false,
+  "name": "Arlene Fay",
+  "age": 68,
+  "conditions": [
+   "Loss of teeth",
+   "Seizure disorder",
+   "Epilepsy",
+   "Anemia",
+   "Sleep disorder",
+   "Obstructive sleep apnea syndrome",
+   "Essential hypertension",
+   "Metabolic syndrome X"
+  ],
+  "meds": [
+   [
+    "simvastatin",
+    "10 MG Oral Tablet",
+    "statin",
+    "2025-12-17",
+    "Dr. Saundra460 Kuphal363"
+   ],
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2025-12-10",
+    "Dr. Tamera164 Shields502"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2025-12-10",
+    "Dr. Tamera164 Shields502"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6.1",
+    "2025-12-10"
+   ],
+   [
+    "potassium",
+    "4.6",
+    "2025-12-17"
+   ],
+   [
+    "eGFR",
+    "72.7",
+    "2025-12-17"
+   ]
+  ],
+  "notes": [
+   [
+    "2025-12-24",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2025-12-17",
+    "Follow-up encounter (procedure) for Hyperlipidemia (disorder)."
+   ],
+   [
+    "2025-12-10",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-11-17",
+    "Encounter for symptom (procedure) for Viral sinusitis (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2025-12-24",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-12-17",
+    "SNOMED:390906007",
+    "SNOMED:55822004",
+    "Follow-up encounter (procedure)"
+   ],
+   [
+    "2025-12-10",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-11-17",
+    "SNOMED:185345009",
+    "SNOMED:444814009",
+    "Encounter for symptom (procedure)"
+   ]
+  ],
+  "last_seen": "2025-12-24"
+ },
+ {
+  "synthea_id": "1edd8627-6282-ea6c-82a0-ca7d6edddceb",
+  "deceased": false,
+  "name": "Burt Huel",
+  "age": 74,
+  "conditions": [
+   "Anemia",
+   "Ischemic heart disease",
+   "Loss of teeth",
+   "Metabolic syndrome X",
+   "Diabetes mellitus type 2",
+   "Chronic kidney disease stage 1",
+   "Disorder of kidney due to diabetes mellitus",
+   "Hypertriglyceridemia"
+  ],
+  "meds": [
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-10-09",
+    "Dr. Gino587 Block661"
+   ],
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-09-09",
+    "Dr. Ethyl508 Rau926"
+   ],
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-09-09",
+    "Dr. Ethyl508 Rau926"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2005-05-18",
+    "Dr. Ethyl508 Rau926"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2005-05-18",
+    "Dr. Ethyl508 Rau926"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2005-05-18",
+    "Dr. Ethyl508 Rau926"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2005-05-18",
+    "Dr. Ethyl508 Rau926"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "4.1",
+    "2026-09-09"
+   ],
+   [
+    "potassium",
+    "4.1",
+    "2026-09-09"
+   ],
+   [
+    "eGFR",
+    "146.7",
+    "2026-09-09"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-10-09",
+    "Follow-up encounter (procedure) for Essential hypertension (disorder)."
+   ],
+   [
+    "2026-09-16",
+    "Ophthalmic examination and evaluation (procedure)."
+   ],
+   [
+    "2026-09-09",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-04-15",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-10-09",
+    "SNOMED:390906007",
+    "SNOMED:59621000",
+    "Follow-up encounter (procedure)"
+   ],
+   [
+    "2026-09-16",
+    "SNOMED:36228007",
+    "none",
+    "Ophthalmic examination and evaluation (procedure)"
+   ],
+   [
+    "2026-09-09",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-04-15",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-10-09"
+ },
+ {
+  "synthea_id": "e2671843-9a01-099e-e253-3b2fa5e1b38b",
+  "deceased": false,
+  "name": "Caitlyn Donnelly",
+  "age": 63,
+  "conditions": [
+   "Anemia",
+   "Polyp of colon"
+  ],
+  "meds": [
+   [
+    "acetaminophen",
+    "300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+    "other",
+    "2026-07-23",
+    "Dr. Buck819 Johnson679"
+   ],
+   [
+    "vitamin",
+    "B12 5 MG/ML Injectable Solution",
+    "other",
+    "1985-07-18",
+    "Dr. Trevor374 Walker122"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6.3",
+    "2026-07-23"
+   ],
+   [
+    "potassium",
+    "4.6",
+    "2026-07-23"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-07-23",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-08-18",
+    "Encounter for check up (procedure) for Screening for malignant neoplasm of colon (procedure)."
+   ],
+   [
+    "2025-07-31",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2025-07-17",
+    "General examination of patient (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-07-23",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-08-18",
+    "SNOMED:185349003",
+    "SNOMED:275978004",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-07-31",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-07-17",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ]
+  ],
+  "last_seen": "2026-07-23"
+ },
+ {
+  "synthea_id": "fc474786-e404-b127-8fee-5aca45cddf77",
+  "deceased": false,
+  "name": "Clarice Kozey",
+  "age": 78,
+  "conditions": [
+   "Anemia",
+   "Essential hypertension",
+   "Loss of teeth",
+   "Acute non-ST segment elevation myocardial infarction",
+   "Chronic kidney disease stage 1",
+   "Disorder of kidney due to diabetes mellitus",
+   "Chronic kidney disease stage 2",
+   "Microalbuminuria due to type 2 diabetes mellitus"
+  ],
+  "meds": [
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-05-16",
+    "Dr. Enrique929 Salda\u00f1a5"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-05-16",
+    "Dr. Enrique929 Salda\u00f1a5"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2020-02-29",
+    "Dr. Alysha630 Koch169"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2020-02-29",
+    "Dr. Alysha630 Koch169"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2020-02-29",
+    "Dr. Alysha630 Koch169"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2020-02-29",
+    "Dr. Alysha630 Koch169"
+   ],
+   [
+    "aspirin",
+    "81 MG Oral Tablet",
+    "antiplatelet",
+    "2007-07-21",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "atenolol",
+    "25 MG Oral Tablet",
+    "other",
+    "2007-07-21",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "lisinopril",
+    "20 MG Oral Tablet",
+    "ace_inhibitor",
+    "2007-07-21",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "prasugrel",
+    "10 MG Oral Tablet",
+    "antiplatelet",
+    "2007-07-21",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "ferrous",
+    "sulfate 325 MG Oral Tablet",
+    "other",
+    "1990-12-15",
+    "Dr. Alysha630 Koch169"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "5.2",
+    "2026-10-28"
+   ],
+   [
+    "eGFR",
+    "6.7",
+    "2026-10-28"
+   ],
+   [
+    "HbA1c",
+    "3.1",
+    "2026-05-16"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-19",
+    "Encounter for problem (procedure) for Chronic kidney disease stage 4 (disorder)."
+   ],
+   [
+    "2026-11-16",
+    "Encounter for problem (procedure) for Chronic kidney disease stage 4 (disorder)."
+   ],
+   [
+    "2026-11-13",
+    "Encounter for problem (procedure) for Chronic kidney disease stage 4 (disorder)."
+   ],
+   [
+    "2026-11-10",
+    "Encounter for problem (procedure) for Chronic kidney disease stage 4 (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-19",
+    "SNOMED:185347001",
+    "SNOMED:431857002",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-16",
+    "SNOMED:185347001",
+    "SNOMED:431857002",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-13",
+    "SNOMED:185347001",
+    "SNOMED:431857002",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-10",
+    "SNOMED:185347001",
+    "SNOMED:431857002",
+    "Encounter for problem (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-19"
+ },
+ {
+  "synthea_id": "2ff13749-833d-0a60-140a-7c8f052289b3",
+  "deceased": false,
+  "name": "Coralie Lubowitz",
+  "age": 55,
+  "conditions": [
+   "Asthma",
+   "Sleep disorder",
+   "Obstructive sleep apnea syndrome",
+   "Essential hypertension",
+   "Osteoarthritis of knee",
+   "Anemia"
+  ],
+  "meds": [
+   [
+    "budesonide",
+    "0.25 MG/ML Inhalation Suspension",
+    "other",
+    "2026-03-23",
+    "Dr. Zane918 Bosco882"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-03-23",
+    "Dr. Zane918 Bosco882"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-03-23",
+    "Dr. Zane918 Bosco882"
+   ],
+   [
+    "albuterol",
+    "0.21 MG/ML Inhalation Solution",
+    "other",
+    "2026-03-23",
+    "Dr. Zane918 Bosco882"
+   ],
+   [
+    "naproxen",
+    "sodium 220 MG Oral Tablet",
+    "nsaid",
+    "2016-08-20",
+    "Dr. Kristin64 Will178"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "eGFR",
+    "85",
+    "2026-03-16"
+   ],
+   [
+    "HbA1c",
+    "5.9",
+    "2026-03-23"
+   ],
+   [
+    "potassium",
+    "4.5",
+    "2026-03-16"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-15",
+    "Asthma follow-up (regime/therapy) for Asthma (disorder)."
+   ],
+   [
+    "2026-03-30",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ],
+   [
+    "2026-03-23",
+    "Urgent care clinic (environment)."
+   ],
+   [
+    "2026-03-16",
+    "Urgent care clinic (environment)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-15",
+    "SNOMED:394701000",
+    "SNOMED:195967001",
+    "Asthma follow-up (regime/therapy)"
+   ],
+   [
+    "2026-03-30",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-03-23",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ],
+   [
+    "2026-03-16",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ]
+  ],
+  "last_seen": "2026-11-15"
+ },
+ {
+  "synthea_id": "2a013c39-180b-b181-09a3-b3637bb46f3a",
+  "deceased": false,
+  "name": "Dalia Effertz",
+  "age": 64,
+  "conditions": [
+   "Chronic sinusitis",
+   "Primary fibromyalgia syndrome",
+   "Ischemic heart disease"
+  ],
+  "meds": [
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2015-09-25",
+    "Dr. Fredrick998 Wintheiser220"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2015-09-25",
+    "Dr. Fredrick998 Wintheiser220"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2015-09-25",
+    "Dr. Fredrick998 Wintheiser220"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2015-09-25",
+    "Dr. Fredrick998 Wintheiser220"
+   ],
+   [
+    "naproxen",
+    "500 MG Oral Tablet",
+    "nsaid",
+    "2010-03-19",
+    "Dr. Antwan357 Lindgren255"
+   ]
+  ],
+  "allergies": [],
+  "labs": [],
+  "notes": [
+   [
+    "2026-11-20",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-12-02",
+    "Encounter for symptom (procedure) for Acute viral pharyngitis (disorder)."
+   ],
+   [
+    "2025-11-14",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-08-01",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-20",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-12-02",
+    "SNOMED:185345009",
+    "SNOMED:195662009",
+    "Encounter for symptom (procedure)"
+   ],
+   [
+    "2025-11-14",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-08-01",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-20"
+ },
+ {
+  "synthea_id": "bd347326-671c-4cdb-470b-62b3049ed377",
+  "deceased": false,
+  "name": "Dorthy Koch",
+  "age": 70,
+  "conditions": [
+   "Loss of teeth",
+   "Malignant neoplasm of breast",
+   "Osteoarthritis of knee"
+  ],
+  "meds": [
+   [
+    "naproxen",
+    "sodium 220 MG Oral Tablet",
+    "nsaid",
+    "1998-07-19",
+    "Dr. M\u00f3nica985 Salazar800"
+   ]
+  ],
+  "allergies": [],
+  "labs": [],
+  "notes": [
+   [
+    "2026-03-09",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-02-23",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-01-18",
+    "Gynecology service (qualifier value) for Malignant neoplasm of breast (disorder)."
+   ],
+   [
+    "2026-01-18",
+    "Screening surveillance (regime/therapy) for Malignant neoplasm of breast (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-03-09",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-02-23",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-01-18",
+    "SNOMED:310061009",
+    "SNOMED:254837009",
+    "Gynecology service (qualifier value)"
+   ],
+   [
+    "2026-01-18",
+    "SNOMED:410410006",
+    "SNOMED:254837009",
+    "Screening surveillance (regime/therapy)"
+   ]
+  ],
+  "last_seen": "2026-03-09"
+ },
+ {
+  "synthea_id": "9ff50ad4-50ee-e229-f857-b7c9e91d2a9c",
+  "deceased": false,
+  "name": "Emmanuel Hills",
+  "age": 71,
+  "conditions": [
+   "Anemia",
+   "Chronic sinusitis",
+   "Essential hypertension",
+   "Metabolic syndrome X",
+   "Polyp of colon",
+   "Chronic intractable migraine without aura",
+   "Recurrent rectal polyp"
+  ],
+  "meds": [
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-03-23",
+    "Dr. Diego848 O'Kon634"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-03-23",
+    "Dr. Diego848 O'Kon634"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6",
+    "2026-03-23"
+   ],
+   [
+    "potassium",
+    "4",
+    "2026-03-23"
+   ],
+   [
+    "eGFR",
+    "95.4",
+    "2026-03-23"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-09-13",
+    "Encounter for check up (procedure) for Polyp of colon (disorder)."
+   ],
+   [
+    "2026-03-23",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-01-28",
+    "Emergency room admission (procedure) for Chronic intractable migraine without aura (disorder)."
+   ],
+   [
+    "2025-12-03",
+    "Emergency room admission (procedure) for Chronic intractable migraine without aura (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-09-13",
+    "SNOMED:185349003",
+    "SNOMED:68496003",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-03-23",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-01-28",
+    "SNOMED:50849002",
+    "SNOMED:124171000119105",
+    "Emergency room admission (procedure)"
+   ],
+   [
+    "2025-12-03",
+    "SNOMED:50849002",
+    "SNOMED:124171000119105",
+    "Emergency room admission (procedure)"
+   ]
+  ],
+  "last_seen": "2026-09-13"
+ },
+ {
+  "synthea_id": "93658e75-11e9-30b3-9d61-97a1ee2b7925",
+  "deceased": false,
+  "name": "Eva Bahringer",
+  "age": 56,
+  "conditions": [
+   "Adolescent idiopathic scoliosis",
+   "Anemia"
+  ],
+  "meds": [
+   [
+    "diphenhydramine",
+    "Hydrochloride 25 MG Oral Tablet",
+    "other",
+    "1974-12-28",
+    "Dr. Maryann106 Hintz995"
+   ]
+  ],
+  "allergies": [
+   [
+    "allergic disposition (finding)",
+    "recorded"
+   ],
+   [
+    "aspirin",
+    "recorded"
+   ]
+  ],
+  "labs": [
+   [
+    "HbA1c",
+    "5.8",
+    "2026-04-23"
+   ],
+   [
+    "potassium",
+    "4.7",
+    "2026-04-23"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-10-29",
+    "Patient encounter procedure (procedure) for Contraception care (regime/therapy)."
+   ],
+   [
+    "2026-07-30",
+    "Patient encounter procedure (procedure) for Contraception care (regime/therapy)."
+   ],
+   [
+    "2026-05-07",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-04-30",
+    "Patient encounter procedure (procedure) for Contraception care (regime/therapy)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-10-29",
+    "SNOMED:308335008",
+    "SNOMED:389095005",
+    "Patient encounter procedure (procedure)"
+   ],
+   [
+    "2026-07-30",
+    "SNOMED:308335008",
+    "SNOMED:389095005",
+    "Patient encounter procedure (procedure)"
+   ],
+   [
+    "2026-05-07",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-04-30",
+    "SNOMED:308335008",
+    "SNOMED:389095005",
+    "Patient encounter procedure (procedure)"
+   ]
+  ],
+  "last_seen": "2026-10-29"
+ },
+ {
+  "synthea_id": "6f8dac68-9750-12bb-b2e8-49dd30f08ccb",
+  "deceased": false,
+  "name": "Gilberto Botello",
+  "age": 61,
+  "conditions": [
+   "Major depressive disorder",
+   "Seizure disorder",
+   "Human immunodeficiency virus infection",
+   "Anemia",
+   "Chronic sinusitis",
+   "Essential hypertension"
+  ],
+  "meds": [
+   [
+    "cobicistat",
+    "150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet",
+    "other",
+    "2026-08-11",
+    "Dr. Althea11 Ankunding277"
+   ],
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-08-11",
+    "Dr. Althea11 Ankunding277"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-08-11",
+    "Dr. Althea11 Ankunding277"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-08-11",
+    "Dr. Althea11 Ankunding277"
+   ],
+   [
+    "fluoxetine",
+    "20 MG Oral Capsule",
+    "other",
+    "1985-01-01",
+    "Dr. Jerrell6 Rippin620"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "5.9",
+    "2026-08-11"
+   ],
+   [
+    "potassium",
+    "5.1",
+    "2026-08-11"
+   ],
+   [
+    "eGFR",
+    "99.1",
+    "2026-08-11"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-10-27",
+    "Encounter for problem (procedure) for Human immunodeficiency virus infection (disorder)."
+   ],
+   [
+    "2026-08-25",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-08-11",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-06-29",
+    "Encounter for problem (procedure) for Human immunodeficiency virus infection (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-10-27",
+    "SNOMED:185347001",
+    "SNOMED:86406008",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-08-25",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-08-11",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-06-29",
+    "SNOMED:185347001",
+    "SNOMED:86406008",
+    "Encounter for problem (procedure)"
+   ]
+  ],
+  "last_seen": "2026-10-27"
+ },
+ {
+  "synthea_id": "5268b482-2e3c-3e69-c90c-f03d39de723f",
+  "deceased": false,
+  "name": "Hosea Wilkinson",
+  "age": 61,
+  "conditions": [
+   "Essential hypertension",
+   "Loss of teeth",
+   "Ischemic heart disease",
+   "Osteoporosis"
+  ],
+  "meds": [
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-07-02",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-07-02",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-07-02",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "alendronic",
+    "acid 10 MG Oral Tablet",
+    "other",
+    "2026-07-02",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2019-05-30",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2019-05-30",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2019-05-30",
+    "Dr. Quentin28 Fritsch593"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2019-05-30",
+    "Dr. Quentin28 Fritsch593"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "eGFR",
+    "99.7",
+    "2026-07-02"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-07-16",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-07-02",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-06-26",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-02-25",
+    "Encounter for check up (procedure) for Screening for malignant neoplasm of colon (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-07-16",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-07-02",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-06-26",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-02-25",
+    "SNOMED:185349003",
+    "SNOMED:275978004",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-07-16"
+ },
+ {
+  "synthea_id": "050cc6ba-4ba1-be20-5098-ec4470f21e47",
+  "deceased": false,
+  "name": "Jeanett Hoppe",
+  "age": 70,
+  "conditions": [
+   "Anemia",
+   "Sleep disorder",
+   "Obstructive sleep apnea syndrome",
+   "Localized, primary osteoarthritis of the hand",
+   "Hyperlipidemia",
+   "Dependent drug abuse"
+  ],
+  "meds": [
+   [
+    "simvastatin",
+    "10 MG Oral Tablet",
+    "statin",
+    "2026-06-25",
+    "Dr. Latoria810 Eichmann909"
+   ],
+   [
+    "diphenhydramine",
+    "Hydrochloride 25 MG Oral Tablet",
+    "other",
+    "1959-10-26",
+    "Dr. Latoria810 Eichmann909"
+   ]
+  ],
+  "allergies": [
+   [
+    "allergic disposition (finding)",
+    "recorded"
+   ]
+  ],
+  "labs": [
+   [
+    "HbA1c",
+    "6.4",
+    "2026-09-22"
+   ],
+   [
+    "potassium",
+    "4.2",
+    "2026-09-22"
+   ],
+   [
+    "eGFR",
+    "66.6",
+    "2026-06-25"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-10-06",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-09-29",
+    "Encounter for symptom (procedure) for Viral sinusitis (disorder)."
+   ],
+   [
+    "2026-09-22",
+    "Encounter for check up (procedure)."
+   ],
+   [
+    "2026-07-14",
+    "Encounter for problem (procedure) for Dependent drug abuse (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-10-06",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-09-29",
+    "SNOMED:185345009",
+    "SNOMED:444814009",
+    "Encounter for symptom (procedure)"
+   ],
+   [
+    "2026-09-22",
+    "SNOMED:185349003",
+    "none",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-07-14",
+    "SNOMED:185347001",
+    "SNOMED:6525002",
+    "Encounter for problem (procedure)"
+   ]
+  ],
+  "last_seen": "2026-10-06"
+ },
+ {
+  "synthea_id": "1e56e84c-8b51-426a-8dcf-efcec12471fc",
+  "deceased": false,
+  "name": "Jerrod Bosco",
+  "age": 55,
+  "conditions": [
+   "Anemia",
+   "Ischemic heart disease"
+  ],
+  "meds": [
+   [
+    "fentanyl",
+    "72 HR Fentanyl 0.025 MG/HR Transdermal System",
+    "other",
+    "2026-09-15",
+    "Dr. Vito638 Barton704"
+   ],
+   [
+    "acetaminophen",
+    "300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+    "other",
+    "2026-09-15",
+    "Dr. Vito638 Barton704"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2024-09-10",
+    "Dr. Vito638 Barton704"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2024-09-10",
+    "Dr. Vito638 Barton704"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2024-09-10",
+    "Dr. Vito638 Barton704"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2024-09-10",
+    "Dr. Vito638 Barton704"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6.2",
+    "2026-09-15"
+   ],
+   [
+    "potassium",
+    "5.1",
+    "2026-09-15"
+   ],
+   [
+    "eGFR",
+    "10.4",
+    "2024-11-17"
+   ],
+   [
+    "INR",
+    "0.9",
+    "2024-11-17"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-09-29",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-09-15",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-09-09",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2024-11-18",
+    "Admission to ward (procedure) for History of coronary artery bypass grafting (situation)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-09-29",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-09-15",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-09-09",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2024-11-18",
+    "SNOMED:305342007",
+    "SNOMED:399261000",
+    "Admission to ward (procedure)"
+   ]
+  ],
+  "last_seen": "2026-09-29"
+ },
+ {
+  "synthea_id": "16cfc2d7-8db4-bacb-1701-fa413d89dd63",
+  "deceased": false,
+  "name": "Kiersten Halvorson",
+  "age": 78,
+  "conditions": [
+   "Localized, primary osteoarthritis of the hand",
+   "Chronic sinusitis",
+   "Hyperlipidemia",
+   "Ischemic heart disease"
+  ],
+  "meds": [
+   [
+    "simvastatin",
+    "10 MG Oral Tablet",
+    "statin",
+    "2026-08-21",
+    "Dr. Mozell819 Prohaska837"
+   ],
+   [
+    "acetaminophen",
+    "300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet",
+    "other",
+    "2026-08-14",
+    "Dr. Daniel959 Ankunding277"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2025-08-15",
+    "Dr. Daniel959 Ankunding277"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2025-08-15",
+    "Dr. Daniel959 Ankunding277"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2025-08-15",
+    "Dr. Daniel959 Ankunding277"
+   ],
+   [
+    "vitamin",
+    "B12 5 MG/ML Injectable Solution",
+    "other",
+    "1964-06-19",
+    "Dr. Mozell819 Prohaska837"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6",
+    "2026-08-14"
+   ],
+   [
+    "potassium",
+    "4.3",
+    "2026-08-21"
+   ],
+   [
+    "eGFR",
+    "68.3",
+    "2026-08-21"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-08-28",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ],
+   [
+    "2026-08-21",
+    "Follow-up encounter (procedure) for Hyperlipidemia (disorder)."
+   ],
+   [
+    "2026-08-14",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-09-05",
+    "Encounter for symptom (procedure) for Acute viral pharyngitis (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-08-28",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-08-21",
+    "SNOMED:390906007",
+    "SNOMED:55822004",
+    "Follow-up encounter (procedure)"
+   ],
+   [
+    "2026-08-14",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-09-05",
+    "SNOMED:185345009",
+    "SNOMED:195662009",
+    "Encounter for symptom (procedure)"
+   ]
+  ],
+  "last_seen": "2026-08-28"
+ },
+ {
+  "synthea_id": "cf319908-afb4-db60-95e1-12cd9e0e2039",
+  "deceased": false,
+  "name": "Logan Koepp",
+  "age": 66,
+  "conditions": [
+   "Chronic sinusitis",
+   "Anemia"
+  ],
+  "meds": [],
+  "allergies": [],
+  "labs": [
+   [
+    "HbA1c",
+    "6.4",
+    "2026-02-09"
+   ],
+   [
+    "potassium",
+    "4.8",
+    "2026-02-09"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-02-23",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-02-09",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-11-21",
+    "Encounter for check up (procedure) for Screening for malignant neoplasm of colon (procedure)."
+   ],
+   [
+    "2025-02-03",
+    "General examination of patient (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-02-23",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-02-09",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-11-21",
+    "SNOMED:185349003",
+    "SNOMED:275978004",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-02-03",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ]
+  ],
+  "last_seen": "2026-02-23"
+ },
+ {
+  "synthea_id": "a4101bab-bf65-a35f-4ad9-fcfa3a11d051",
+  "deceased": false,
+  "name": "Manual O'Connell",
+  "age": 81,
+  "conditions": [
+   "Impacted molars",
+   "Chronic intractable migraine without aura",
+   "Dependent drug abuse",
+   "Essential hypertension",
+   "Chronic sinusitis",
+   "Ischemic heart disease",
+   "Acute ST segment elevation myocardial infarction",
+   "Chronic kidney disease stage 1"
+  ],
+  "meds": [
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-10-29",
+    "Dr. Kyoko885 Price929"
+   ],
+   [
+    "aspirin",
+    "81 MG Oral Tablet",
+    "antiplatelet",
+    "2021-04-29",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "metoprolol",
+    "tartrate 25 MG Oral Tablet",
+    "other",
+    "2021-04-29",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "atorvastatin",
+    "40 MG Oral Tablet",
+    "statin",
+    "2021-04-29",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "prasugrel",
+    "10 MG Oral Tablet",
+    "antiplatelet",
+    "2021-04-29",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2017-04-06",
+    "Dr. Elvin140 Marks830"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2017-04-06",
+    "Dr. Elvin140 Marks830"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2017-04-06",
+    "Dr. Elvin140 Marks830"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4.8",
+    "2026-10-29"
+   ],
+   [
+    "eGFR",
+    "73.8",
+    "2026-10-29"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-11",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-10-29",
+    "Urgent care clinic (environment)."
+   ],
+   [
+    "2026-09-24",
+    "Encounter for check up (procedure)."
+   ],
+   [
+    "2026-08-29",
+    "Encounter for problem (procedure) for Dependent drug abuse (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-11",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-10-29",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ],
+   [
+    "2026-09-24",
+    "SNOMED:185349003",
+    "none",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-08-29",
+    "SNOMED:185347001",
+    "SNOMED:6525002",
+    "Encounter for problem (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-11"
+ },
+ {
+  "synthea_id": "088047ea-5cf6-2dfd-3b89-c0c8a1813de8",
+  "deceased": false,
+  "name": "Marcelo Gulgowski",
+  "age": 83,
+  "conditions": [
+   "Anemia",
+   "Chronic sinusitis",
+   "Essential hypertension",
+   "Metabolic syndrome X",
+   "Acute non-ST segment elevation myocardial infarction",
+   "Polyp of colon",
+   "Recurrent rectal polyp",
+   "Aortic valve stenosis"
+  ],
+  "meds": [
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-11-12",
+    "Dr. Santina680 Dicki44"
+   ],
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-11-12",
+    "Dr. Santina680 Dicki44"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-11-12",
+    "Dr. Santina680 Dicki44"
+   ],
+   [
+    "aspirin",
+    "81 MG Oral Capsule [Vazalore]",
+    "antiplatelet",
+    "2026-11-12",
+    "Dr. Santina680 Dicki44"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-11-12",
+    "Dr. Santina680 Dicki44"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2014-10-10",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet",
+    "other",
+    "1989-06-22",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "atorvastatin",
+    "10 MG Oral Tablet",
+    "statin",
+    "1989-06-22",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "losartan",
+    "potassium 50 MG Oral Tablet",
+    "arb",
+    "1989-06-22",
+    "Dr. Gabriel934 Reilly981"
+   ],
+   [
+    "prasugrel",
+    "10 MG Oral Tablet",
+    "antiplatelet",
+    "1989-06-22",
+    "Dr. Gabriel934 Reilly981"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4.5",
+    "2026-11-12"
+   ],
+   [
+    "eGFR",
+    "58.5",
+    "2026-11-12"
+   ],
+   [
+    "HbA1c",
+    "3.2",
+    "2026-11-12"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-12",
+    "Encounter for check up (procedure)."
+   ],
+   [
+    "2026-10-22",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-10-08",
+    "Encounter for check up (procedure)."
+   ],
+   [
+    "2026-07-16",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-12",
+    "SNOMED:185349003",
+    "none",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-10-22",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-10-08",
+    "SNOMED:185349003",
+    "none",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-07-16",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-12"
+ },
+ {
+  "synthea_id": "aadc2096-5a43-89b3-f25e-0d482cfb82eb",
+  "deceased": false,
+  "name": "Marilyn Lueilwitz",
+  "age": 75,
+  "conditions": [
+   "Chronic sinusitis",
+   "Essential hypertension",
+   "Anemia",
+   "Chronic kidney disease stage 1",
+   "Disorder of kidney due to diabetes mellitus",
+   "Chronic kidney disease stage 2",
+   "Microalbuminuria due to type 2 diabetes mellitus",
+   "Chronic kidney disease stage 3"
+  ],
+  "meds": [
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-11-18",
+    "Dr. Mica978 Lemke654"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-11-18",
+    "Dr. Mica978 Lemke654"
+   ],
+   [
+    "clopidogrel",
+    "75 MG Oral Tablet",
+    "antiplatelet",
+    "2025-08-27",
+    "Dr. Luisa710 Casas271"
+   ],
+   [
+    "simvastatin",
+    "20 MG Oral Tablet",
+    "statin",
+    "2025-08-27",
+    "Dr. Luisa710 Casas271"
+   ],
+   [
+    "metoprolol",
+    "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet",
+    "other",
+    "2025-08-27",
+    "Dr. Luisa710 Casas271"
+   ],
+   [
+    "nitroglycerin",
+    "0.4 MG/ACTUAT Mucosal Spray",
+    "other",
+    "2025-08-27",
+    "Dr. Luisa710 Casas271"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4.9",
+    "2026-11-18"
+   ],
+   [
+    "eGFR",
+    "47.4",
+    "2026-11-18"
+   ],
+   [
+    "HbA1c",
+    "2.9",
+    "2026-11-18"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-18",
+    "Urgent care clinic (environment)."
+   ],
+   [
+    "2026-11-11",
+    "Emergency room admission (procedure)."
+   ],
+   [
+    "2026-11-04",
+    "Urgent care clinic (environment)."
+   ],
+   [
+    "2026-10-28",
+    "Emergency room admission (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-18",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ],
+   [
+    "2026-11-11",
+    "SNOMED:50849002",
+    "none",
+    "Emergency room admission (procedure)"
+   ],
+   [
+    "2026-11-04",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ],
+   [
+    "2026-10-28",
+    "SNOMED:50849002",
+    "none",
+    "Emergency room admission (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-18"
+ },
+ {
+  "synthea_id": "66636198-6666-2b51-b0cf-dce451c2a854",
+  "deceased": false,
+  "name": "Mary Beatty",
+  "age": 59,
+  "conditions": [
+   "Seizure disorder",
+   "Sepsis",
+   "Chronic intractable migraine without aura"
+  ],
+  "meds": [
+   [
+    "clonazepam",
+    "0.25 MG Oral Tablet",
+    "other",
+    "1989-04-06",
+    "Dr. Gregory545 Toy286"
+   ]
+  ],
+  "allergies": [],
+  "labs": [],
+  "notes": [
+   [
+    "2026-04-09",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-03-26",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-03-20",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2024-07-04",
+    "Emergency room admission (procedure) for Chronic intractable migraine without aura (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-04-09",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-03-26",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-03-20",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2024-07-04",
+    "SNOMED:50849002",
+    "SNOMED:124171000119105",
+    "Emergency room admission (procedure)"
+   ]
+  ],
+  "last_seen": "2026-04-09"
+ },
+ {
+  "synthea_id": "e58580f0-9f51-8db5-250e-558069d1de03",
+  "deceased": false,
+  "name": "Minnie Wolff",
+  "age": 59,
+  "conditions": [
+   "Hyperlipidemia"
+  ],
+  "meds": [
+   [
+    "simvastatin",
+    "10 MG Oral Tablet",
+    "statin",
+    "2026-07-04",
+    "Dr. Emory494 Schuster709"
+   ],
+   [
+    "ferrous",
+    "sulfate 325 MG Oral Tablet",
+    "other",
+    "1990-07-20",
+    "Dr. Emory494 Schuster709"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4.1",
+    "2026-07-04"
+   ],
+   [
+    "eGFR",
+    "66.3",
+    "2026-07-04"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-07-04",
+    "Follow-up encounter (procedure) for Hyperlipidemia (disorder)."
+   ],
+   [
+    "2026-06-19",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-07-04",
+    "Follow-up encounter (procedure) for Hyperlipidemia (disorder)."
+   ],
+   [
+    "2025-06-27",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-07-04",
+    "SNOMED:390906007",
+    "SNOMED:55822004",
+    "Follow-up encounter (procedure)"
+   ],
+   [
+    "2026-06-19",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-07-04",
+    "SNOMED:390906007",
+    "SNOMED:55822004",
+    "Follow-up encounter (procedure)"
+   ],
+   [
+    "2025-06-27",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-07-04"
+ },
+ {
+  "synthea_id": "d0f08bcc-c1be-c8e8-2769-fdce29f49381",
+  "deceased": false,
+  "name": "Missy Schulist",
+  "age": 69,
+  "conditions": [
+   "Loss of teeth",
+   "Sepsis",
+   "Diabetes mellitus type 2",
+   "Hypertriglyceridemia",
+   "Metabolic syndrome X",
+   "Anemia",
+   "Disorder of kidney due to diabetes mellitus",
+   "Microalbuminuria due to type 2 diabetes mellitus"
+  ],
+  "meds": [
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-11-20",
+    "Dr. Patty600 Bashirian201"
+   ],
+   [
+    "tacrolimus",
+    "24 HR tacrolimus 5 MG Extended Release Oral Capsule [Astagraf]",
+    "other",
+    "2026-11-20",
+    "Dr. Patty600 Bashirian201"
+   ],
+   [
+    "naproxen",
+    "sodium 220 MG Oral Tablet",
+    "nsaid",
+    "2003-06-13",
+    "Dr. Silva841 Grimes165"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4",
+    "2026-11-20"
+   ],
+   [
+    "eGFR",
+    "75.4",
+    "2026-11-20"
+   ],
+   [
+    "HbA1c",
+    "4",
+    "2026-11-20"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-20",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-10-23",
+    "Encounter for check up (procedure)."
+   ],
+   [
+    "2026-10-16",
+    "Urgent care clinic (environment)."
+   ],
+   [
+    "2026-10-02",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-20",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-10-23",
+    "SNOMED:185349003",
+    "none",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-10-16",
+    "SNOMED:702927004",
+    "none",
+    "Urgent care clinic (environment)"
+   ],
+   [
+    "2026-10-02",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-20"
+ },
+ {
+  "synthea_id": "acdcbac2-71af-8303-a14c-0fd675651842",
+  "deceased": false,
+  "name": "Natisha Pouros",
+  "age": 60,
+  "conditions": [
+   "Recurrent urinary tract infection",
+   "Osteoarthritis of knee"
+  ],
+  "meds": [
+   [
+    "naproxen",
+    "sodium 220 MG Oral Tablet",
+    "nsaid",
+    "2024-03-01",
+    "Dr. Cindie288 Zulauf375"
+   ]
+  ],
+  "allergies": [],
+  "labs": [],
+  "notes": [
+   [
+    "2026-04-16",
+    "Encounter for check up (procedure) for Gingivitis (disorder)."
+   ],
+   [
+    "2026-04-02",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2026-02-10",
+    "Encounter for check up (procedure) for Screening for malignant neoplasm of colon (procedure)."
+   ],
+   [
+    "2025-05-01",
+    "Encounter for symptom (procedure) for Acute bronchitis (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-04-16",
+    "SNOMED:185349003",
+    "SNOMED:66383009",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2026-04-02",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2026-02-10",
+    "SNOMED:185349003",
+    "SNOMED:275978004",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2025-05-01",
+    "SNOMED:185345009",
+    "SNOMED:10509002",
+    "Encounter for symptom (procedure)"
+   ]
+  ],
+  "last_seen": "2026-04-16"
+ },
+ {
+  "synthea_id": "0152a5e3-d54d-d70c-c3b8-225fdd76c114",
+  "deceased": false,
+  "name": "Ona Schmitt",
+  "age": 66,
+  "conditions": [
+   "Essential hypertension",
+   "Metabolic syndrome X",
+   "Chronic kidney disease stage 1",
+   "Disorder of kidney due to diabetes mellitus",
+   "Chronic kidney disease stage 2",
+   "Microalbuminuria due to type 2 diabetes mellitus",
+   "Chronic kidney disease stage 3",
+   "Proteinuria due to type 2 diabetes mellitus"
+  ],
+  "meds": [
+   [
+    "insulin",
+    "isophane, human 70 UNT/ML / insulin, regular, human 30 UNT/ML Injectable Suspension [Humulin]",
+    "other",
+    "2026-09-25",
+    "Dr. Tabatha105 Roob72"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-09-25",
+    "Dr. Tabatha105 Roob72"
+   ],
+   [
+    "alendronic",
+    "acid 10 MG Oral Tablet",
+    "other",
+    "2026-09-25",
+    "Dr. Tabatha105 Roob72"
+   ],
+   [
+    "vitamin",
+    "B12 5 MG/ML Injectable Solution",
+    "other",
+    "1996-07-26",
+    "Dr. Tabatha105 Roob72"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "potassium",
+    "4.6",
+    "2026-11-09"
+   ],
+   [
+    "eGFR",
+    "21.2",
+    "2026-11-09"
+   ],
+   [
+    "HbA1c",
+    "3.1",
+    "2026-09-25"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-11-18",
+    "Encounter for problem (procedure) for End-stage renal disease (disorder)."
+   ],
+   [
+    "2026-11-15",
+    "Encounter for problem (procedure) for End-stage renal disease (disorder)."
+   ],
+   [
+    "2026-11-12",
+    "Encounter for problem (procedure) for End-stage renal disease (disorder)."
+   ],
+   [
+    "2026-11-09",
+    "Encounter for problem (procedure) for End-stage renal disease (disorder)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-11-18",
+    "SNOMED:185347001",
+    "SNOMED:46177005",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-15",
+    "SNOMED:185347001",
+    "SNOMED:46177005",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-12",
+    "SNOMED:185347001",
+    "SNOMED:46177005",
+    "Encounter for problem (procedure)"
+   ],
+   [
+    "2026-11-09",
+    "SNOMED:185347001",
+    "SNOMED:46177005",
+    "Encounter for problem (procedure)"
+   ]
+  ],
+  "last_seen": "2026-11-18"
+ },
+ {
+  "synthea_id": "c60d8094-ba7c-51a6-07b0-2e0e0ce9fb52",
+  "deceased": false,
+  "name": "Rodrigo Mitchell",
+  "age": 69,
+  "conditions": [
+   "Essential hypertension"
+  ],
+  "meds": [
+   [
+    "hydrochlorothiazide",
+    "25 MG Oral Tablet",
+    "other",
+    "2026-05-02",
+    "Dr. Eldridge510 Marquardt819"
+   ],
+   [
+    "lisinopril",
+    "10 MG Oral Tablet",
+    "ace_inhibitor",
+    "2026-05-02",
+    "Dr. Eldridge510 Marquardt819"
+   ],
+   [
+    "amlodipine",
+    "2.5 MG Oral Tablet",
+    "other",
+    "2026-05-02",
+    "Dr. Eldridge510 Marquardt819"
+   ]
+  ],
+  "allergies": [],
+  "labs": [
+   [
+    "eGFR",
+    "151.8",
+    "2026-05-02"
+   ]
+  ],
+  "notes": [
+   [
+    "2026-05-02",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2025-04-26",
+    "General examination of patient (procedure)."
+   ],
+   [
+    "2024-05-04",
+    "Encounter for check up (procedure) for Patient referral for dental care (procedure)."
+   ],
+   [
+    "2024-04-20",
+    "General examination of patient (procedure)."
+   ]
+  ],
+  "billing": [
+   [
+    "2026-05-02",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2025-04-26",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ],
+   [
+    "2024-05-04",
+    "SNOMED:185349003",
+    "SNOMED:103697008",
+    "Encounter for check up (procedure)"
+   ],
+   [
+    "2024-04-20",
+    "SNOMED:162673000",
+    "none",
+    "General examination of patient (procedure)"
+   ]
+  ],
+  "last_seen": "2026-05-02"
+ }
+]

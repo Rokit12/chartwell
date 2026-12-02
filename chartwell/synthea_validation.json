@@ -1,0 +1,7 @@
+{
+ "bundles": 32,
+ "resources": 53902,
+ "invalid_bundles": 0,
+ "errors": [],
+ "validator": "fhir.resources R4B"
+}
