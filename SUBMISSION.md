@@ -2,7 +2,7 @@
 
 **Theme:** Theme 6 · Medical record management
 **One line:** The right context, for the right clinician, with a full audit trail.
-**Repository:** https://github.com/<your-account>/chartwell
+**Repository:** https://github.com/Rokit12/chartwell
 **Demo video:** [docs/demo/chartwell.mp4](docs/demo/chartwell.mp4)
 
 ## Problem
