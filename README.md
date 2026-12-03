@@ -2,6 +2,23 @@
 
 **Theme 6 · Medical record management.** 25 synthetic patients generated with [Synthea](https://github.com/synthetichealth/synthea) (FHIR R4; no real data; not for clinical use) are organised into three governed datapacks. Care agents each see only what they should, and Meko itself enforces it.
 
+## Contents
+
+1. [Overview](#overview)
+2. [Results](#results-offline-local-meko-stand-in)
+3. [Live with Claude on hosted Meko](#live-with-claude-on-hosted-meko)
+4. [Demo video](#demo-video)
+5. [Run](#run)
+6. [Setup](#setup)
+7. [FHIR validation and PHI protection](#fhir-validation-and-phi-protection)
+8. [How it's built](#how-its-built)
+9. [Models](#models)
+10. [What running on hosted Meko taught us](#what-running-on-hosted-meko-taught-us)
+11. [Meko plan limits](#meko-plan-limits)
+12. [Notes](#notes)
+
+## Overview
+
 **Data.** `java -jar synthea.jar -p 25 -s 4242 -cs 4242 -a 55-85 Massachusetts`, then `python -m chartwell.fhir output/fhir` extracts each living patient's active conditions, active medications (RxNorm), allergies, latest dosing labs (LOINC: INR, eGFR, potassium, HbA1c) and recent encounters into `synthea_patients.json`. At load time `fhir.INJECT` plants six known medication problems in the four oldest patients; `app.provenance` records which items are Synthea and which were planted. The five hand-written cases are kept as test fixtures (`CHARTWELL_DATASET=fixtures`).
 
 ![Chartwell](docs/screenshots/chartwell.png)
@@ -32,10 +49,13 @@ The six planted problems: warfarin + ibuprofen, missing INR, metformin at eGFR 2
 
 The audit report (artifact) is built from the Meko traces: per case, which agent read which datapacks, memory writes, and every access denial.
 
-## Run
-```bash
-uvicorn chartwell.server:app --port 8006     # or: python -m chartwell.headless
-```
+## Live with Claude on hosted Meko
+
+Nov 29, 2026: hosted Meko (Standard tier) plus `claude-sonnet-5-5`, every model call real (0 fallbacks), [log](docs/live/chartwell-live-claude-2026-11-29.log).
+
+6/6 planted problems found, the same 1 finding on unmodified Synthea data, billing → clinical denied 25/25, 101 traces audited. The model wrote 25 overviews and 25 care-plan notes: **110 of 115 overview sentences cite the numbered record facts**. The other 5 are the model's own observations, such as "the record lists conflicting CKD stages" (Synthea had recorded both stage 3 and 4) or "no medications are listed". It also flagged an eGFR of 6.7 that doesn't fit the recorded stage 4.
+
+**Dec 1 rerun with FHIR validation and Presidio** ([log](docs/live/chartwell-live-claude-2026-12-01.log)): 32/32 bundles valid FHIR R4, 6/6 planted problems found, billing datapack PHI scan **0 findings**, and 6 PHI spans redacted from the audit excerpts (more than offline because the model's overviews name the patient); 109/114 overview sentences cite the record.
 
 ## Demo video
 [docs/demo/chartwell.mp4](docs/demo/chartwell.mp4): narrated, captioned walk-through of every step (captions also in [chartwell.srt](docs/demo/chartwell.srt)). It is recorded from the dashboard on the local Meko stand-in, so anyone can regenerate it, and ends on the numbers from the live run on hosted Meko with Claude.
@@ -47,6 +67,10 @@ Narration is in `docs/demo/narration.json`. The voice is Piper (`pip install pip
 Shot list for a longer hand-recorded version:
 Organise → summaries (every line cited) → med-rec (open PT-S01: three alerts, one of them from Synthea's own prescriptions with guideline sections) → care plans (alert → decision) → billing (denial in trace) → audit report → replay med-rec from Meko.
 
+## Run
+```bash
+uvicorn chartwell.server:app --port 8006     # or: python -m chartwell.headless
+```
 
 ## Setup
 
@@ -72,20 +96,6 @@ Open the dashboard, press the numbered steps left to right, then click any item.
 
 Tuning that mattered: spaCy's small English model tagged the drug "Lisinopril" as a person and two SNOMED codes as a person and a place. Drug names are on an allow-list, and name/place matches containing digits are rejected, so the scan reports only real PHI (tested). Without Presidio installed the app still runs, and the report says the scan was skipped.
 
-## Live with Claude on hosted Meko
-
-Nov 29, 2026: hosted Meko (Standard tier) plus `claude-sonnet-5-5`, every model call real (0 fallbacks), [log](docs/live/chartwell-live-claude-2026-11-29.log).
-
-6/6 planted problems found, the same 1 finding on unmodified Synthea data, billing → clinical denied 25/25, 101 traces audited. The model wrote 25 overviews and 25 care-plan notes: **110 of 115 overview sentences cite the numbered record facts**. The other 5 are the model's own observations, such as "the record lists conflicting CKD stages" (Synthea had recorded both stage 3 and 4) or "no medications are listed". It also flagged an eGFR of 6.7 that doesn't fit the recorded stage 4.
-
-**Dec 1 rerun with FHIR validation and Presidio** ([log](docs/live/chartwell-live-claude-2026-12-01.log)): 32/32 bundles valid FHIR R4, 6/6 planted problems found, billing datapack PHI scan **0 findings**, and 6 PHI spans redacted from the audit excerpts (more than offline because the model's overviews name the patient); 109/114 overview sentences cite the record.
-
-## Models
-
-With `ANTHROPIC_API_KEY` set, agents call Claude (`claude-sonnet-5-5` by default; set `LLM_MODEL` to change it). Here the model writes each pre-visit overview, citing the numbered record facts sentence by sentence, and each care-plan note. What stays deterministic, so results are auditable and replayable: medication reconciliation (interaction, kidney, allergy and monitoring rules), access control and the audit; the app counts overview sentences without a valid citation.
-
-Without a key, each model call is replaced by deterministic text built from the same retrieved context, and tokens are estimated from the exact prompt. Every run with a key ends with a line like `llm: claude-sonnet-5-5 · 96 model calls · 0 fallbacks`. Any call that failed is counted as a fallback and its error is shown, never hidden. Extended thinking is off for these short, structured turns (`LLM_THINKING=1` turns it on).
-
 ## How it's built
 
 ```
@@ -98,6 +108,12 @@ scripts/       screenshots.py: runs the dashboard and captures docs/screenshots/
 ```
 
 Offline runs use `mekokit`'s local stand-in, which implements Meko's tool names and the response shapes verified on hosted Meko. Live runs use the same code against `https://mcp.mekodata.ai/mcp` (logs in [docs/live](docs/live)).
+
+## Models
+
+With `ANTHROPIC_API_KEY` set, agents call Claude (`claude-sonnet-5-5` by default; set `LLM_MODEL` to change it). Here the model writes each pre-visit overview, citing the numbered record facts sentence by sentence, and each care-plan note. What stays deterministic, so results are auditable and replayable: medication reconciliation (interaction, kidney, allergy and monitoring rules), access control and the audit; the app counts overview sentences without a valid citation.
+
+Without a key, each model call is replaced by deterministic text built from the same retrieved context, and tokens are estimated from the exact prompt. Every run with a key ends with a line like `llm: claude-sonnet-5-5 · 96 model calls · 0 fallbacks`. Any call that failed is counted as a fallback and its error is shown, never hidden. Extended thinking is off for these short, structured turns (`LLM_THINKING=1` turns it on).
 
 ## What running on hosted Meko taught us
 
