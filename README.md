@@ -2,6 +2,8 @@
 
 **Theme 6 · Medical record management.** 25 synthetic patients generated with [Synthea](https://github.com/synthetichealth/synthea) (FHIR R4; no real data; not for clinical use) are organised into three governed datapacks. Care agents each see only what they should, and Meko itself enforces it.
 
+**Key tools:** **fhir.resources** (validates records against the FHIR R4B standard) · **Microsoft Presidio** + **spaCy** (detect personal health information).
+
 ## Contents
 
 1. [Overview](#overview)
