@@ -190,7 +190,9 @@ class Chartwell(App):
             allergies = [f for f in facts if f["kind"] == "allergy"]
             labs = {f["lab"]: f for f in facts if f["kind"] == "dosing_lab"}
             guide = {kb.source_of(k["chunk_text"]): kb.strip_marker(k["chunk_text"])
-                     for k in sc.knowledge_search("interactions allergies kidney monitoring medication safety", PHARM, case, limit=6)}
+                     # through context_search so Meko's self-learning sees (and can score) the search
+                     for k in sc.context_search("Which medication safety checks apply: interactions, allergies, kidney function "
+                                                "and monitoring?", PHARM, case, limit=6)["knowledge"]}
             case.step("medrec", "read medication list", {"datapack": PHARM, "patient": pid, "method": "complete list (memory_get_all), not ranked search"},
                       {"medications": [m["text"] for m in meds], "allergies": [a["text"] for a in allergies], "dosing_labs": [l["text"] for l in labs.values()],
                        "guideline_sections": list(guide)}, f"{len(meds)} medications, {len(allergies)} allergies, {len(labs)} dosing labs", kind="retrieval")

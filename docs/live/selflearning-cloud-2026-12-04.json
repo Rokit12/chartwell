@@ -1,0 +1,271 @@
+{
+ "rolled_back": {},
+ "app": "chartwell",
+ "meko": "cloud",
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "probes_before": {
+  "summary": {
+   "keywords": {
+    "n": 8,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "mrr": 1.0
+   },
+   "question": {
+    "n": 8,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "probes": {
+   "keywords": [
+    {
+     "q": "warfarin NSAID interaction",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S01] warfarin 5 mg daily, started 2024-11-20 by Dr Lee (cardiology) {patient=PT-S01 drug=warfarin class=a"
+    },
+    {
+     "q": "simvastatin clarithromycin interaction",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S22] simvastatin 10 MG Oral Tablet, started 2026-07-04 by Dr. Emory494 Schuster709 {patient=PT-S22 drug=s"
+    },
+    {
+     "q": "ACE inhibitor ARB lisinopril losartan",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "penicillin allergy alternative",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S03] amoxicillin prescribed despite penicillin allergy (anaphylaxis (2019)). Recommended: stop now; use do"
+    },
+    {
+     "q": "metformin eGFR kidney",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "DOSING LAB [PT-S24] eGFR 10.4 on 2024-11-17 {patient=PT-S24 lab=eGFR value=10.4 date=2024-11-17}"
+    },
+    {
+     "q": "warfarin INR monitoring",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] no INR in 20 weeks Recommended: order an INR this week (guideline: med_safety_guide.md) {patient=PT-S"
+    },
+    {
+     "q": "potassium ACE inhibitor monitoring",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "warfarin pain paracetamol",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] warfarin with ibuprofen: bleeding risk. Recommended: stop the NSAID, use paracetamol; check INR withi"
+    }
+   ],
+   "question": [
+    {
+     "q": "Can a patient on warfarin take ibuprofen?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S01] ibuprofen 400 mg three times daily, started 2026-11-08 by urgent care {patient=PT-S01 drug=ibuprofen"
+    },
+    {
+     "q": "Is it safe to give clarithromycin to someone on simvastatin?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S04] simvastatin with clarithromycin: rhabdomyolysis risk. Recommended: pause simvastatin during the cours"
+    },
+    {
+     "q": "Can lisinopril and losartan be combined?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "What antibiotic can a penicillin-allergic patient take for sinusitis?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S03] amoxicillin prescribed despite penicillin allergy (anaphylaxis (2019)). Recommended: stop now; use do"
+    },
+    {
+     "q": "When should metformin be stopped for kidney function?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] metformin with eGFR 27: below 30. Recommended: stop metformin; review diabetes plan (guideline: med_s"
+    },
+    {
+     "q": "How often does a stable warfarin patient need an INR check?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] no INR in 20 weeks Recommended: order an INR this week (guideline: med_safety_guide.md) {patient=PT-S"
+    },
+    {
+     "q": "What potassium level needs action on an ACE inhibitor?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "What should we prefer for pain in a patient on warfarin?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] warfarin with ibuprofen: bleeding risk. Recommended: stop the NSAID, use paracetamol; check INR withi"
+    }
+   ]
+  }
+ },
+ "probes_after": {
+  "summary": {
+   "keywords": {
+    "n": 8,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "mrr": 1.0
+   },
+   "question": {
+    "n": 8,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "probes": {
+   "keywords": [
+    {
+     "q": "warfarin NSAID interaction",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S01] warfarin 5 mg daily, started 2024-11-20 by Dr Lee (cardiology) {patient=PT-S01 drug=warfarin class=a"
+    },
+    {
+     "q": "simvastatin clarithromycin interaction",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S22] simvastatin 10 MG Oral Tablet, started 2026-07-04 by Dr. Emory494 Schuster709 {patient=PT-S22 drug=s"
+    },
+    {
+     "q": "ACE inhibitor ARB lisinopril losartan",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "penicillin allergy alternative",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S03] amoxicillin prescribed despite penicillin allergy (anaphylaxis (2019)). Recommended: stop now; use do"
+    },
+    {
+     "q": "metformin eGFR kidney",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "DOSING LAB [PT-S24] eGFR 10.4 on 2024-11-17 {patient=PT-S24 lab=eGFR value=10.4 date=2024-11-17}"
+    },
+    {
+     "q": "warfarin INR monitoring",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] no INR in 20 weeks Recommended: order an INR this week (guideline: med_safety_guide.md) {patient=PT-S"
+    },
+    {
+     "q": "potassium ACE inhibitor monitoring",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "warfarin pain paracetamol",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] warfarin with ibuprofen: bleeding risk. Recommended: stop the NSAID, use paracetamol; check INR withi"
+    }
+   ],
+   "question": [
+    {
+     "q": "Can a patient on warfarin take ibuprofen?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MEDICATION [PT-S01] ibuprofen 400 mg three times daily, started 2026-11-08 by urgent care {patient=PT-S01 drug=ibuprofen"
+    },
+    {
+     "q": "Is it safe to give clarithromycin to someone on simvastatin?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S04] simvastatin with clarithromycin: rhabdomyolysis risk. Recommended: pause simvastatin during the cours"
+    },
+    {
+     "q": "Can lisinopril and losartan be combined?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "What antibiotic can a penicillin-allergic patient take for sinusitis?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S03] amoxicillin prescribed despite penicillin allergy (anaphylaxis (2019)). Recommended: stop now; use do"
+    },
+    {
+     "q": "When should metformin be stopped for kidney function?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S02] metformin with eGFR 27: below 30. Recommended: stop metformin; review diabetes plan (guideline: med_s"
+    },
+    {
+     "q": "How often does a stable warfarin patient need an INR check?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] no INR in 20 weeks Recommended: order an INR this week (guideline: med_safety_guide.md) {patient=PT-S"
+    },
+    {
+     "q": "What potassium level needs action on an ACE inhibitor?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] lisinopril with losartan: dual RAAS blockade. Recommended: stop one agent; recheck potassium and crea"
+    },
+    {
+     "q": "What should we prefer for pain in a patient on warfarin?",
+     "dp": "chartwell-pharmacy",
+     "rank": 1,
+     "top": "MED ALERT [PT-S01] warfarin with ibuprofen: bleeding risk. Recommended: stop the NSAID, use paracetamol; check INR withi"
+    }
+   ]
+  }
+ },
+ "loops": [
+  {
+   "datapack": "chartwell-pharmacy",
+   "fixes": [],
+   "tried": 0,
+   "noted": 0,
+   "score_up": 0,
+   "mean_lift": null,
+   "band_up": 0,
+   "fixed": 0
+  }
+ ],
+ "quality_before": {
+  "chartwell-pharmacy": {
+   "pct": null,
+   "potential_pct": null,
+   "searches": 0,
+   "high": 0
+  }
+ },
+ "quality_after": {
+  "chartwell-pharmacy": {
+   "pct": 0,
+   "potential_pct": 100,
+   "searches": 28,
+   "high": 0
+  }
+ }
+}

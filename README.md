@@ -7,17 +7,19 @@
 ## Contents
 
 1. [Overview](#overview)
-2. [Results](#results-offline-local-meko-stand-in)
-3. [Live with Claude on hosted Meko](#live-with-claude-on-hosted-meko)
-4. [Demo video](#demo-video)
-5. [Run](#run)
-6. [Setup](#setup)
-7. [FHIR validation and PHI protection](#fhir-validation-and-phi-protection)
-8. [How it's built](#how-its-built)
-9. [Models](#models)
-10. [What running on hosted Meko taught us](#what-running-on-hosted-meko-taught-us)
-11. [Meko plan limits](#meko-plan-limits)
-12. [Notes](#notes)
+2. [Architecture](#architecture)
+3. [Results](#results-offline-local-meko-stand-in)
+4. [Retrieval quality and Meko self-learning](#retrieval-quality-and-meko-self-learning)
+5. [Live with Claude on hosted Meko](#live-with-claude-on-hosted-meko)
+6. [Demo video](#demo-video)
+7. [Run](#run)
+8. [Setup](#setup)
+9. [FHIR validation and PHI protection](#fhir-validation-and-phi-protection)
+10. [How it's built](#how-its-built)
+11. [Models](#models)
+12. [What running on hosted Meko taught us](#what-running-on-hosted-meko-taught-us)
+13. [Meko plan limits](#meko-plan-limits)
+14. [Notes](#notes)
 
 ## Overview
 
@@ -37,6 +39,26 @@ Each agent calls Meko as its own user, with Viewer or Contributor roles on just 
 
 Med-rec reads the patient's **complete** medication list (paged `memory_get_all`), not a ranked search, because a safety check must not miss a drug. It checks interactions, allergy conflicts, kidney dosing and missing monitoring against the medication-safety guide in the pharmacy KB, and shares alerts the care-plan agent acts on.
 
+## Architecture
+
+```mermaid
+flowchart LR
+  FH[Synthea FHIR bundles] --> V[fhir.resources<br/>R4B validation]
+  V --> CL[(chartwell-clinical)]
+  V --> PH[(chartwell-pharmacy<br/>meds + safety guide KB)]
+  V --> BI[(chartwell-billing)]
+  SUMM[Summariser] -->|cited summaries| CL
+  MR[Medication reconciliation] -->|context_search| PH
+  MR -->|alerts| CP[Care-plan agent]
+  BA[Billing agent] -->|billing only| BI
+  BA -.->|denied| CL
+  BA --> PR[Presidio + spaCy<br/>PHI scan]
+  SUMM & MR & CP & BA -.->|traces| AU[Audit report, redacted]
+  SL[Meko self-learning] -.->|weak searches → context notes| PH
+```
+
+Solid arrows are what agents read and write in Meko; dotted ones are traces and the self-learning loop.
+
 ## Results (offline, local Meko stand-in)
 
 | | Synthea (25 patients) | Hand-written fixtures (5) |
@@ -50,6 +72,33 @@ Med-rec reads the patient's **complete** medication list (paged `memory_get_all`
 The six planted problems: warfarin + ibuprofen, missing INR, metformin at eGFR 27, lisinopril + losartan, amoxicillin with penicillin anaphylaxis, simvastatin + clarithromycin. An earlier live run of the fixture version on hosted Meko matched these numbers, and its replays reproduced from the live traces. **Live on hosted Meko, Synthea version** (Standard tier, Nov 28, 2026, [log](docs/live/chartwell-live-2026-11-28.log)): 25 patients, 382 memories across the clinical / pharmacy / billing datapacks, **6/6 planted problems found**, the same 1 finding on unmodified Synthea data, billing → clinical denied 25/25, 101 traces audited. Summaries had 234 statements live against 403 offline, all with a source: hosted search returns fewer record chunks per query.
 
 The audit report (artifact) is built from the Meko traces: per case, which agent read which datapacks, memory writes, and every access denial.
+
+## Retrieval quality and Meko self-learning
+
+Every repo ships `mekokit/learning.py`, which uses Meko's self-learning tools on the hosted service. It runs in five steps:
+
+1. `selflearning_query_log` lists the agents' searches that Meko rated low or mid.
+2. For each one, Claude checks whether any stored memory or knowledge document answers it.
+3. If one does, the loop adds a `CONTEXT NOTE` memory that pairs the question with that answer word for word.
+4. `selflearning_verify` asks Meko to replay the original search and say whether its score went up.
+5. Eight held-out probes (`chartwell/probes.py`) score retrieval before and after, with hit@1, hit@3 and MRR. If those probes get worse, the loop deletes its own notes.
+
+Run on hosted Meko, 2026-12-04 ([json](docs/live/selflearning-cloud-2026-12-04.json)):
+
+| Probes (held out) | hit@1 | hit@3 | MRR |
+|---|---:|---:|---:|
+| Before · as agents ask today | 100% | 100% | 1.00 |
+| Before · as a plain question | 100% | 100% | 1.00 |
+| After loop · as agents ask today | 100% | 100% | 1.00 |
+| After loop · as a plain question | 100% | 100% | 1.00 |
+
+| Datapack (Meko's replay of real agent searches) | Weak searches | Note added | Score up | Mean score gain | Band up | Reached high |
+|---|---:|---:|---:|---:|---:|---:|
+| chartwell-pharmacy | 0 | 0 | 0 | – | 0 | 0 |
+
+The app now searches through `context_search`, so Meko's self-learning can see its searches. No weak searches had been logged when this ran, and the held-out probes were already 100%.
+
+Run it yourself: `MEKO_MODE=cloud python -m mekokit.learning chartwell`. Use `--seed` for the local stand-in.
 
 ## Live with Claude on hosted Meko
 
