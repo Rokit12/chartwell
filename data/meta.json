@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "slug": "chartwell",
+  "name": "Chartwell",
+  "theme": "Theme 6 \u00b7 Medical record management",
+  "tagline": "the right context, for the right clinician, with a full audit trail",
+  "steps": [
+   {
+    "id": "ingest",
+    "label": "Organise the records",
+    "sub": "clinical / pharmacy / billing datapacks"
+   },
+   {
+    "id": "summaries",
+    "label": "Pre-visit summaries",
+    "sub": "summariser, with sources"
+   },
+   {
+    "id": "medrec",
+    "label": "Medication reconciliation",
+    "sub": "conflicts + missing info"
+   },
+   {
+    "id": "careplans",
+    "label": "Care plans",
+    "sub": "uses shared alerts"
+   },
+   {
+    "id": "billing",
+    "label": "Billing run",
+    "sub": "billing datapack only"
+   },
+   {
+    "id": "audit",
+    "label": "Audit report",
+    "sub": "from traces"
+   }
+  ],
+  "metric_columns": [
+   "Result"
+  ],
+  "llm": "claude-sonnet-5-5",
+  "feed_title": "Patients & actions"
+ },
+ "steps": [
+  "ingest",
+  "summaries",
+  "medrec",
+  "careplans",
+  "billing",
+  "audit"
+ ],
+ "frames": 7,
+ "log": [
+  {
+   "step": "ingest",
+   "seconds": 359.2,
+   "result": {
+    "chartwell-clinical": 122,
+    "chartwell-pharmacy": 160,
+    "chartwell-billing": 100
+   }
+  },
+  {
+   "step": "summaries",
+   "seconds": 97.5,
+   "result": null
+  },
+  {
+   "step": "medrec",
+   "seconds": 64.5,
+   "result": null
+  },
+  {
+   "step": "careplans",
+   "seconds": 75.8,
+   "result": null
+  },
+  {
+   "step": "billing",
+   "seconds": 19.3,
+   "result": null
+  },
+  {
+   "step": "audit",
+   "seconds": 39.7,
+   "result": {
+    "traces": 101,
+    "denials": 25
+   }
+  }
+ ],
+ "repo": "https://github.com/Rokit12/chartwell",
+ "recorded": "2026-12-11",
+ "meko_mode": "cloud",
+ "llm": "claude-sonnet-5-5"
+}
