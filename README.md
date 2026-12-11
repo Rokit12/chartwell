@@ -4,6 +4,8 @@
 
 **Key tools:** **fhir.resources** (validates records against the FHIR R4B standard) · **Microsoft Presidio** + **spaCy** (detect personal health information).
 
+**Live demo:** [rokit12.github.io/chartwell/](https://rokit12.github.io/chartwell/). It's a recorded run on hosted Meko with Claude: click the numbered steps to replay what the agents did, and open any item to see its Meko decision trace. To run it live, follow [Setup](#setup).
+
 ## Contents
 
 1. [Overview](#overview)
@@ -121,6 +123,12 @@ Organise → summaries (every line cited) → med-rec (open PT-S01: three alerts
 ## Run
 ```bash
 uvicorn chartwell.server:app --port 8006     # or: python -m chartwell.headless
+```
+
+To record a run as a static demo page (this is how the live demo was made):
+
+```bash
+MEKO_MODE=cloud python -m mekokit.snapshot chartwell ingest summaries medrec careplans billing audit --out demo-site
 ```
 
 ## Setup
